@@ -4,7 +4,7 @@ Python practice repo for building problem-solving confidence one small program a
 The goal is simple: write code regularly, keep the solutions easy to read, and use 
 Git history as proof of daily progress.
 
-## Current Structure
+## Current Structure   
 ```text  
 logic_lab/
 ├── DAY 1 TO 15/              # Day 1-7 practice files, four per day
